@@ -2,6 +2,8 @@
 
 This is the source code for integrating LiveBin into DuckDB
 
+
+
 ## LiveBin
 - Complie
     ```
@@ -33,3 +35,6 @@ This is the source code for integrating LiveBin into DuckDB
     pragma tpch(6);
     pragma tpch(6);
     ```
+
+## Note
+We have removed the "extension/httpfs" directory. If the code compilation fails, you need to download the corresponding code section.
