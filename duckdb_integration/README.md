@@ -5,7 +5,7 @@ This is the source code for integrating LiveBin into DuckDB
 
 
 ## LiveBin
-- Complie
+- Compile
     ```
     cd duckdb_livebin/
     DISABLE_SANITIZER=1 GEN=ninja BUILD_TPCH=1 BUILD_JSON=1 BUILD_AUTOCOMPLETE=1 make

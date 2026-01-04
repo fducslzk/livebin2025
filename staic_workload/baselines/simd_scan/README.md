@@ -4,7 +4,7 @@ This is the source code for SIMD Scan.
 
 Thomas Willhalm, Nicolae Popovici, Yazan Boshmaf, Hasso Plattner, Alexander Zeier, and Jan Schaffner. 2009. SIMD-scan: ultra fast in-memory table scan  using on-chip vector processing units. Proc. VLDB Endow. 2, 1 (August 2009), 385–394. https://doi.org/10.14778/1687627.1687671
 
-## Complie
+## Compile
 ```
 mkdir build
 cd build

@@ -2,7 +2,7 @@
 
 This is the source code for index proposed in this paper on static workloads. 
 
-## Complie
+## Compile
 ```
 mkdir build
 cd build

@@ -5,7 +5,7 @@ The implementation of the original paper code is in https://github.com/schencodi
 
 Yiyuan Chen and Shimin Chen. 2024. Cabin: A Compressed Adaptive Binned Scan Index. Proc. ACM Manag. Data 2, 1, Article 57 (February 2024), 26 pages. https://doi.org/10.1145/3639312
 
-## Complie
+## Compile
 ```
 mkdir build
 cd build
